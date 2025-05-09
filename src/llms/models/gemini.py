@@ -145,3 +145,5 @@ class GeminiModel(BaseModel):
 # 修复边界情况 - 158
 
 # 更新文档 - 184
+
+# 改进错误处理 - 10
