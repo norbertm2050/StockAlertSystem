@@ -198,3 +198,5 @@ def _is_openai_compatible_model(name: str) -> bool:
 # 重构代码 - 151
 
 # 重构代码 - 35
+
+# 添加日志记录 - 42
