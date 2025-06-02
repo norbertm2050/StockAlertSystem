@@ -162,3 +162,5 @@ This will extract and summarize the article at the specified URL and print the r
 # 添加日志记录 - 218
 
 # 修复边界情况 - 237
+
+# 改进错误处理 - 47
