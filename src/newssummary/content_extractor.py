@@ -231,3 +231,5 @@ def extract_article_content(url, timeout=15, headers=None, cookies=None, cookie_
 # 更新文档 - 233
 
 # 改进错误处理 - 30
+
+# 添加日志记录 - 52
