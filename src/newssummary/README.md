@@ -166,3 +166,5 @@ This will extract and summarize the article at the specified URL and print the r
 # 改进错误处理 - 47
 
 # 优化性能 - 51
+
+# 重构代码 - 58
