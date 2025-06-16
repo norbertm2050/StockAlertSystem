@@ -305,3 +305,5 @@ def take_tradingview_chart_screenshot(*args, **kwargs):
 # 更新文档 - 81
 
 # 改进错误处理 - 121
+
+# 改进错误处理 - 73
