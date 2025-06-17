@@ -212,3 +212,5 @@ These alerts are designed to identify high-probability trading setups. By unders
 # 修复边界情况 - 199
 
 # 改进错误处理 - 18
+
+# 更新文档 - 74
