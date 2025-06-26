@@ -79,3 +79,5 @@ def search_internet(query: str, max_results: int = 3) -> List[Dict]:
 # 改进错误处理 - 140
 
 # 增强功能 - 174
+
+# 优化性能 - 87
