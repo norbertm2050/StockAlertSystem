@@ -182,3 +182,5 @@ def _localize_value(text: str, zh: bool) -> str:
 # 重构代码 - 97
 
 # 改进错误处理 - 116
+
+# 添加日志记录 - 129
