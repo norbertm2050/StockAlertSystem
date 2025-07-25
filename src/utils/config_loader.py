@@ -202,3 +202,5 @@ def _is_openai_compatible_model(name: str) -> bool:
 # 添加日志记录 - 42
 
 # 重构代码 - 119
+
+# 改进错误处理 - 134
