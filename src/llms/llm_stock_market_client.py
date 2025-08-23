@@ -123,3 +123,5 @@ class MarketBriefingClient:
 # 改进错误处理 - 22
 
 # 优化性能 - 63
+
+# 添加日志记录 - 183
