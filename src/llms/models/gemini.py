@@ -157,3 +157,5 @@ class GeminiModel(BaseModel):
 # 添加日志记录 - 160
 
 # 更新文档 - 175
+
+# 重构代码 - 244
