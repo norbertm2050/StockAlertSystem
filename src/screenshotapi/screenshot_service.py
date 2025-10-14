@@ -311,3 +311,5 @@ def take_tradingview_chart_screenshot(*args, **kwargs):
 # 添加日志记录 - 111
 
 # 更新文档 - 250
+
+# 重构代码 - 276
