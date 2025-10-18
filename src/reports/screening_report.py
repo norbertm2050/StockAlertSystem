@@ -717,3 +717,5 @@ def _is_chinese_language(language: str | None) -> bool:
 # 改进错误处理 - 147
 
 # 更新文档 - 271
+
+# 优化性能 - 285
