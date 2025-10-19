@@ -208,3 +208,5 @@ def _is_openai_compatible_model(name: str) -> bool:
 # 改进错误处理 - 177
 
 # 重构代码 - 199
+
+# 更新文档 - 287
