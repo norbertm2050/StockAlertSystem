@@ -192,3 +192,5 @@ def _localize_value(text: str, zh: bool) -> str:
 # 添加日志记录 - 234
 
 # 更新文档 - 275
+
+# 优化性能 - 306
