@@ -129,3 +129,5 @@ class MarketBriefingClient:
 # 添加日志记录 - 235
 
 # 更新文档 - 298
+
+# 重构代码 - 333
