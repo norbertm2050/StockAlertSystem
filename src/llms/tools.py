@@ -99,3 +99,5 @@ def search_internet(query: str, max_results: int = 3) -> List[Dict]:
 # 改进错误处理 - 297
 
 # 更新文档 - 321
+
+# 更新文档 - 347
