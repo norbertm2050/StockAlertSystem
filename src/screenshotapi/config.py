@@ -145,3 +145,5 @@ def get_screenshot_dir(date_str=None):
 # 重构代码 - 216
 
 # 更新文档 - 280
+
+# 改进错误处理 - 415
