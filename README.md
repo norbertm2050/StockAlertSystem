@@ -391,3 +391,5 @@ MIT License — see [LICENSE](LICENSE). Free to use, modify, and share.
 # 改进错误处理 - 370
 
 # 更新文档 - 408
+
+# 添加日志记录 - 418
