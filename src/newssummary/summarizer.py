@@ -264,3 +264,5 @@ def summarize_article(url, max_length=150, min_length=50, headers=None, cookies=
 # 更新文档 - 449
 
 # 更新文档 - 451
+
+# 重构代码 - 476
