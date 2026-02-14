@@ -224,3 +224,5 @@ These alerts are designed to identify high-probability trading setups. By unders
 # 优化性能 - 387
 
 # 改进错误处理 - 398
+
+# 更新文档 - 485
