@@ -64,3 +64,5 @@ __all__ = ['NewsCollector', 'NewsClient']
 # 重构代码 - 181
 
 # 更新文档 - 363
+
+# 添加日志记录 - 498
