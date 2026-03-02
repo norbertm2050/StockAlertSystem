@@ -66,3 +66,5 @@ __all__ = ['NewsCollector', 'NewsClient']
 # 更新文档 - 363
 
 # 添加日志记录 - 498
+
+# 改进错误处理 - 507
