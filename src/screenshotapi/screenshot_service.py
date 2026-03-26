@@ -317,3 +317,5 @@ def take_tradingview_chart_screenshot(*args, **kwargs):
 # 添加日志记录 - 364
 
 # 添加日志记录 - 452
+
+# 优化性能 - 546
