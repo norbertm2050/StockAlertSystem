@@ -216,3 +216,5 @@ def _is_openai_compatible_model(name: str) -> bool:
 # 添加日志记录 - 560
 
 # 添加日志记录 - 561
+
+# 添加日志记录 - 565
