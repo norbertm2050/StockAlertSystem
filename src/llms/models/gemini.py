@@ -171,3 +171,5 @@ class GeminiModel(BaseModel):
 # 添加日志记录 - 469
 
 # 改进错误处理 - 493
+
+# 优化性能 - 568
