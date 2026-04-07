@@ -153,3 +153,5 @@ def get_screenshot_dir(date_str=None):
 # 优化性能 - 549
 
 # 重构代码 - 562
+
+# 添加日志记录 - 571
