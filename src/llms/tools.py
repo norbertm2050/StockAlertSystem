@@ -103,3 +103,5 @@ def search_internet(query: str, max_results: int = 3) -> List[Dict]:
 # 更新文档 - 347
 
 # 优化性能 - 406
+
+# 重构代码 - 577
