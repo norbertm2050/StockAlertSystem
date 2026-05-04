@@ -1,0 +1,28 @@
+services:
+  breakoutanalysis:
+    build:
+      context: .
+    container_name: breakoutanalysis
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      TZ: Etc/UTC
+      ANALYSIS_BASE_DIR: /app/analysis
+      LOCAL_MARKDOWN_ENABLED: "true"
+      LOCAL_MARKDOWN_DIR: /app/local_reports
+      LLM_CURRENT_MODEL: ${LLM_CURRENT_MODEL:-gemini-2.5-pro}
+      ANALYSIS_OUTPUT_LANGUAGE: ${ANALYSIS_OUTPUT_LANGUAGE:-zh-CN}
+      ALPACA_USE_PAPER: "true"
+      ALPACA_DATA_FEED: iex
+      NEWS_SUMMARIZE_ARTICLES: "false"
+    volumes:
+      - ./analysis:/app/analysis
+      - ./local_reports:/app/local_reports
+      - ./assets:/app/assets
+    healthcheck:
+      test: ["CMD", "python", "-c", "from src.utils.config_loader import load_config; assert load_config('config/config.json').get('llms')"]
+      interval: 60s
+      timeout: 15s
+      retries: 3
+      start_period: 30s

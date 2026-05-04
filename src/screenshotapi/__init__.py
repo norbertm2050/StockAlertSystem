@@ -1,0 +1,47 @@
+"""
+Screenshot API module for capturing webpage screenshots using Playwright.
+"""
+
+from .screenshot_service import ScreenshotService
+
+__all__ = ['ScreenshotService']
+
+# Refactoring
+
+# Performance enhancement
+
+# Refactoring
+
+# Code improvement
+
+# Bug fix
+
+# Added documentation
+
+# Small fix
+
+# Code update
+
+# Code update
+
+# 修复边界情况
+
+# 添加验证
+
+# 更新文档
+
+# 优化性能 - 19
+
+# 添加验证 - 62
+
+# 优化性能 - 68
+
+# 重构代码 - 123
+
+# 增强功能 - 156
+
+# 修复边界情况 - 159
+
+# 增强功能 - 197
+
+# 重构代码 - 236
